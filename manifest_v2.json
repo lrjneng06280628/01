@@ -3,14 +3,14 @@
     "id": "a062800000000001",
     "restype": "canopus",
     "name": "缓存清理器",
-    "description": "一个小米手环9pro用来清理缓存的工具，不知道其他型号能不能使用先发了 10 pro 的 不能用别怪我，需要用到 canopus，预览图是 AI 生成的 可能不太好看",
+    "description": "一个小米手环9pro用来清理缓存的工具，不知道其他型号能不能使用先发了 10 pro 的 不能用别怪我，需要用到 canopus",
     "preview": [
-      "media/cacheclean-preview1.png",
-      "media/cacheclean-preview2.png",
-      "media/cacheclean-preview3.png"
+      "media/1000103789.jpg",
+      "media/1000103787.jpg",
+      "media/1000103786.jpg"
     ],
-    "icon": "media/cacheclean-icon.png",
-    "cover": "media/cacheclean-cover.png",
+    "icon": "media/1000103791.png",
+    "cover": "media/1000103785.jpg",
     "author": [
       {
         "name": "bandbbs_3348206",
