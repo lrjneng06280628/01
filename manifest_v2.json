@@ -1,15 +1,15 @@
 {
   "item": {
-    "id": "a062800000000001",
+    "id": "huancunqingli",
     "restype": "canopus",
     "name": "缓存清理器",
     "description": "一个小米手环9pro用来清理缓存的工具，不知道其他型号能不能使用先发了 10 pro 的 不能用别怪我，需要用到 canopus",
     "preview": [
       "media/1000103789.jpg",
       "media/1000103787.jpg",
-      "media/1000103786.jpg"
+      "media/1000103785.jpg"
     ],
-    "icon": "media/1000103791.png",
+    "icon": "media/1000103794.png",
     "cover": "media/1000103785.jpg",
     "author": [
       {
@@ -22,7 +22,7 @@
   "downloads": {
     "xmb9p": {
       "version": "0.2.1",
-      "file_name": "downloads/a062800000000001.canopus",
+      "file_name": "downloads/huancunqingli.canopus",
       "versionCode": 4,
       "canopus": {
         "abi": 2
@@ -30,7 +30,7 @@
     },
     "xmb10p": {
       "version": "0.2.1",
-      "file_name": "downloads/a062800000000001.canopus",
+      "file_name": "downloads/huancunqingli.canopus",
       "versionCode": 4,
       "canopus": {
         "abi": 2
