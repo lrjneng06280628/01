@@ -1,9 +1,9 @@
 {
   "item": {
-    "id": "huancunqingli",
+    "id": "com_astro_huancl",
     "restype": "canopus",
     "name": "米环清理",
-    "description": "一个小米手环9pro用来清理缓存的工具，不知道其他型号能不能使用先发了 10 pro 的 不能用别怪我，需要用到 canopus",
+    "description": "一个小米手环9pro用来清理缓存的工具，用到 canopus。",
     "preview": [
       "media/1000103789.jpg",
       "media/1000103787.jpg",
@@ -22,7 +22,7 @@
   "downloads": {
     "xmb9p": {
       "version": "0.3.0",
-      "file_name": "downloads/huancunqingli.canopus",
+      "file_name": "downloads/com_astro_huancl.canopus",
       "versionCode": 5,
       "canopus": {
         "abi": 2,
@@ -32,25 +32,5 @@
       }
     }
   },
-  "ext": {
-    "trialDownloads": {
-      "xmb10p": {
-        "version": "0.3.0",
-        "file_name": "downloads/trial/huancunqingli.canopus",
-        "versionCode": 5,
-        "updatelogs": [
-          {
-            "version": "0.3.0",
-            "content": "小米手环10pro不保证能使用"
-          }
-        ],
-        "canopus": {
-          "abi": 2,
-          "targets": [
-            "xiaomi-band-9-pro-3.1.190"
-          ]
-        }
-      }
-    }
-  }
+  "ext": {}
 }
